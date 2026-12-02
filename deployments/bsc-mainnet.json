@@ -1,0 +1,39 @@
+{
+  "chainId": 56,
+  "network": "BNB Smart Chain mainnet",
+  "contracts": [
+    {
+      "name": "UnifiedFeeRouterV6",
+      "address": "0x3abb96f22604c1EaFAa6852d2071cEEC332fDcED",
+      "verified": true,
+      "codeSize": 14310,
+      "role": "swap router (V2/V3/mixed)",
+      "feeBps": 25
+    },
+    {
+      "name": "LaunchpadFeeRouter",
+      "address": "0xa8dFE56554BB8bd4ABad59fBB174926073b7b209",
+      "verified": true,
+      "codeSize": 4031,
+      "role": "launchpad buy/sell router",
+      "feeBps": 25
+    },
+    {
+      "name": "YesToken",
+      "address": "0xc22955b28e092060bc5d1e1f3b9d4dcd81091111",
+      "verified": true,
+      "role": "BEP-20 token",
+      "totalSupply": "100000000"
+    }
+  ],
+  "compiler": {
+    "version": "0.8.28",
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "viaIR": true,
+    "evmVersion": "shanghai"
+  },
+  "notes": "Fee parameters and fee recipient are immutable. No proxy contracts are used."
+}
